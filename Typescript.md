@@ -35,14 +35,12 @@ Cette commande génère un fichier `tsconfig.json` contenant les configurations 
 Enfin, ajoutez les scripts suivants dans le fichier package.json. Ces scripts vous permettront de réaliser un build ou de démarrer le projet en mode développement :
 
 ```json
-...
  "scripts": {
       "test": "jest",
       "start:build": "tsc -p .",
       "start:dev": "ts-node-dev --respawn --transpile-only  src/index.ts",
       "start:prod": "tsc -p . && NODE_ENV=prod node dist/index.js"
    },
-...
 ```
 - test : Exécute les tests unitaires à l’aide de Jest.
 - start:build : Effectue le build du projet en convertissant les fichiers TypeScript en fichiers JavaScript natifs dans un dossier configuré avec `outDir`.
